@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandana N | Portfolio</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional portfolio of Chandana N - BCA Student, Full Stack Java Developer, and Frontend Developer. Explore my projects, skills, certifications, and experience.">
+    <meta name="keywords" content="Chandana N, Portfolio, BCA Student, Full Stack Java Developer, Frontend Developer, Web Developer, Java Developer, Cybersecurity, Rooman Technologies, Codec Technologies">
+    <meta name="author" content="Chandana N">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chandana N | Portfolio">
+    <meta property="og:description" content="Professional portfolio of Chandana N - BCA Student, Full Stack Java Developer, and Frontend Developer.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Chandana N | Portfolio">
+    <meta property="twitter:description" content="Professional portfolio of Chandana N - BCA Student, Full Stack Java Developer, and Frontend Developer.">
+
+    <!-- Fonts: Google Fonts Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="glass-navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="gradient-text">Chandana</span><span class="text-white">.N</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle Button -->
+            <button class="mobile-toggle" aria-label="Toggle menu" id="mobileToggle">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active"><i data-lucide="home"></i> Home</a></li>
+                    <li><a href="#about" class="nav-link"><i data-lucide="user"></i> About</a></li>
+                    <li><a href="#skills" class="nav-link"><i data-lucide="cpu"></i> Skills</a></li>
+                    <li><a href="#experience" class="nav-link"><i data-lucide="briefcase"></i> Experience</a></li>
+                    <li><a href="#projects" class="nav-link"><i data-lucide="folder-git-2"></i> Projects</a></li>
+                    <li><a href="#certificates" class="nav-link"><i data-lucide="award"></i> Certificates</a></li>
+                    <li><a href="#github" class="nav-link"><i data-lucide="github"></i> GitHub</a></li>
+                    <li><a href="#highlights" class="nav-link"><i data-lucide="sparkles"></i> Highlights</a></li>
+                    <li><a href="#contact" class="nav-link"><i data-lucide="mail"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <!-- Profile Image with Soft Animated Glow -->
+                <div class="hero-profile-container">
+                    <div class="profile-glow-ring"></div>
+                    <div class="profile-image-frame">
+                        <img id="heroProfileImg" src="chandu.jpg" alt="Chandana N Profile Image" 
+                             onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><defs><linearGradient id=\'grad\' x1=\'0%\' y1=\'0%\' x2=\'100%\' y2=\'100%\'><stop offset=\'0%\' style=\'stop-color:%23a855f7;stop-opacity:1\' /><stop offset=\'100%\' style=\'stop-color:%236366f1;stop-opacity:1\' /></linearGradient></defs><rect width=\'100\' height=\'100\' fill=\'url(%23grad)\'/><circle cx=\'50\' cy=\'45\' r=\'22\' fill=\'%23ffffff\' opacity=\'0.9\'/><path d=\'M25,80 C25,60 75,60 75,80\' fill=\'%23ffffff\' opacity=\'0.9\'/><text x=\'50\' y=\'92\' font-size=\'8\' font-weight=\'bold\' text-anchor=\'middle\' fill=\'%23ffffff\' font-family=\'system-ui\'>CHANDANA N</text></svg>'">
+                    </div>
+                </div>
+
+                <!-- Hero Copy -->
+                <div class="hero-content">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 class="hero-name">Chandana N</h1>
+                    <h2 class="hero-subtitle">BCA Student | Full Stack Java Developer | Frontend Developer</h2>
+                    
+                    <!-- Dynamic Typing Container -->
+                    <div class="typing-container">
+                        <span class="typing-static">I am a </span>
+                        <span class="typing-animated" id="typingText"></span><span class="typing-cursor">|</span>
+                    </div>
+
+                    <!-- Quote -->
+                    <div class="hero-quote-box glass-card">
+                        <i data-lucide="quote" class="quote-icon"></i>
+                        <p class="hero-quote">"Code. Learn. Build. Repeat."</p>
+                    </div>
+
+                    <!-- Short Bio -->
+                    <p class="hero-intro">
+                        Passionate BCA student and technology enthusiast interested in software development and cybersecurity. I enjoy building practical web applications, solving problems, and continuously learning modern technologies.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary"><i data-lucide="eye"></i> View Projects</a>
+                        <a href="#contact" class="btn btn-secondary"><i data-lucide="send"></i> Contact Me</a>
+                        <a href="https://github.com/chandanachandanan34-ui" target="_blank" rel="noopener" class="btn btn-github"><i data-lucide="github"></i> GitHub Profile</a>
+                        
+                    </div>
+                </div>
+
+                <!-- Live Metrics Sidebar -->
+                <div class="hero-widgets">
+                    <!-- Portfolio Views Widget -->
+                    <div class="widget-card glass-card">
+                        <div class="widget-icon-box purple-glow">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <div class="widget-data">
+                            <span class="widget-label">Portfolio Views</span>
+                            <span class="widget-value" id="viewCounter">1,482</span>
+                        </div>
+                    </div>
+
+                    <!-- Time & Date Widget -->
+                    <div class="widget-card glass-card">
+                        <div class="widget-icon-box indigo-glow">
+                            <i data-lucide="calendar"></i>
+                        </div>
+                        <div class="widget-data">
+                            <span class="widget-label" id="widgetDate">Monday, Jun 29, 2026</span>
+                            <span class="widget-value" id="widgetTime">12:57:36 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Get To Know Me</p>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- About Profile Card -->
+                    <div class="about-card-col">
+                        <div class="glass-card about-profile-card">
+                            <div class="about-img-container">
+                                <img id="aboutProfileImg" src="chandu.jpg" alt="Chandana N"
+                                     onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><defs><linearGradient id=\'grad2\' x1=\'0%\' y1=\'0%\' x2=\'100%\' y2=\'100%\'><stop offset=\'0%\' style=\'stop-color:%23a855f7;stop-opacity:1\' /><stop offset=\'100%\' style=\'stop-color:%236366f1;stop-opacity:1\' /></linearGradient></defs><rect width=\'100\' height=\'100\' fill=\'url(%23grad2)\'/><circle cx=\'50\' cy=\'45\' r=\'22\' fill=\'%23ffffff\' opacity=\'0.9\'/><path d=\'M25,80 C25,60 75,60 75,80\' fill=\'%23ffffff\' opacity=\'0.9\'/><text x=\'50\' y=\'92\' font-size=\'8\' font-weight=\'bold\' text-anchor=\'middle\' fill=\'%23ffffff\' font-family=\'system-ui\'>CN</text></svg>'">
+                            </div>
+                            <h3>Chandana N</h3>
+                            <p class="about-role">BCA Student & Developer</p>
+                            
+                            <div class="about-card-info">
+                                <div class="info-item">
+                                    <i data-lucide="map-pin"></i>
+                                    <span>Karnataka, India</span>
+                                </div>
+                                <div class="info-item">
+                                    <i data-lucide="graduation-cap"></i>
+                                    <span>BCA Undergraduate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- About Narrative & Education -->
+                    <div class="about-content-col">
+                        <div class="about-description">
+                            <p class="narrative-p">
+                                Hi, I'm <strong>Chandana N</strong>, a BCA student, Full Stack Java Developer, and technology enthusiast passionate about building efficient and user-friendly digital solutions.
+                            </p>
+                            <p class="narrative-p">
+                                I enjoy creating interactive web applications and continuously learning modern technologies. My journey includes frontend development, backend fundamentals, databases, and cybersecurity concepts.
+                            </p>
+                            <p class="narrative-p">
+                                I believe in a <strong>"never stop learning"</strong> mindset and actively improve my skills through projects, internships, certifications, and practical implementation.
+                            </p>
+                            <p class="narrative-p highlight-p">
+                                I am open to internships, collaborations, and opportunities to grow as a developer.
+                            </p>
+                        </div>
+
+                        <!-- Education Segment -->
+                        <div class="education-container">
+                            <h3 class="sub-section-title"><i data-lucide="graduation-cap" class="title-icon"></i> Education</h3>
+                            <div class="education-card glass-card">
+                                <div class="edu-header">
+                                    <h4>BCA in Computer Applications</h4>
+                                    <span class="edu-duration">2024 – 2027</span>
+                                </div>
+                                <p class="edu-institution">University College for Women, Malleshwaram</p>
+                                <p class="edu-desc">Gaining deep foundational knowledge in computer science, software engineering principles, database structures, and network architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding section-bg">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">My Capabilities</p>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Skills Grid -->
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="code-2" class="skills-icon purple"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge"><span class="badge-icon python-c">Py</span> Python</div>
+                            <div class="skill-badge"><span class="badge-icon java-c">J</span> Java</div>
+                            <div class="skill-badge"><span class="badge-icon c-c">C</span> C</div>
+                            <div class="skill-badge"><span class="badge-icon sql-c">SQL</span> SQL</div>
+                            <div class="skill-badge"><span class="badge-icon js-c">JS</span> JavaScript</div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Technologies -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="layout" class="skills-icon blue"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge"><span class="badge-icon html-c">H</span> HTML</div>
+                            <div class="skill-badge"><span class="badge-icon css-c">C</span> CSS</div>
+                            <div class="skill-badge"><span class="badge-icon js-c">JS</span> JavaScript</div>
+                            <div class="skill-badge"><span class="badge-icon ejs-c">E</span> EJS</div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="database" class="skills-icon green"></i>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge"><span class="badge-icon pg-c">PG</span> PostgreSQL</div>
+                            <div class="skill-badge"><span class="badge-icon mongo-c">M</span> MongoDB</div>
+                        </div>
+                    </div>
+
+                    <!-- Core Computer Science Concepts -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="book-open" class="skills-icon orange"></i>
+                            <h3>Core Concepts</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge">DBMS</div>
+                            <div class="skill-badge">Data Structures</div>
+                            <div class="skill-badge">OOPS</div>
+                            <div class="skill-badge">Computer Networks</div>
+                        </div>
+                    </div>
+
+                    <!-- Libraries & Developer Tools -->
+                    <div class="skills-card glass-card">
+                        <div class="skills-card-header">
+                            <i data-lucide="wrench" class="skills-icon pink"></i>
+                            <h3>Libraries & Tools</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge">NumPy</div>
+                            <div class="skill-badge">Pandas</div>
+                            <div class="skill-badge">Matplotlib</div>
+                            <div class="skill-badge"><span class="badge-icon git-c">G</span> Git</div>
+                            <div class="skill-badge"><span class="badge-icon github-c">GH</span> GitHub</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dual Layout: Favorites and Learning -->
+                <div class="skills-meta-grid">
+                    <!-- Loved Tech Stack -->
+                    <div class="meta-skills-card glass-card">
+                        <h3><i data-lucide="heart" class="text-red"></i> Tech Stack I Love Working With</h3>
+                        <div class="love-badge-container">
+                            <div class="love-badge html-love">
+                                <i data-lucide="terminal"></i>
+                                <span>HTML</span>
+                            </div>
+                            <div class="love-badge css-love">
+                                <i data-lucide="palette"></i>
+                                <span>CSS</span>
+                            </div>
+                            <div class="love-badge sql-love">
+                                <i data-lucide="database"></i>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Currently Learning -->
+                    <div class="meta-skills-card glass-card">
+                        <h3><i data-lucide="compass" class="text-cyan"></i> Currently Learning</h3>
+                        <div class="learning-grid">
+                            <div class="learning-item">
+                                <div class="pulse-indicator"></div>
+                                <span>Web Development Bootcamp (Udemy - In Progress)</span>
+                            </div>
+                            <div class="learning-item">
+                                <div class="pulse-indicator"></div>
+                                <span>Full Stack Java</span>
+                            </div>
+                            <div class="learning-item">
+                                <div class="pulse-indicator"></div>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="learning-item">
+                                <div class="pulse-indicator"></div>
+                                <span>Cybersecurity Fundamentals</span>
+                            </div>
+                            <div class="learning-item">
+                                <div class="pulse-indicator"></div>
+                                <span>Modern Web Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">My Career Journey</p>
+                    <h2 class="section-title">Experience & Timeline</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="experience-timeline-grid">
+                    <!-- Career Experience -->
+                    <div class="experience-col">
+                        <h3 class="sub-section-title"><i data-lucide="briefcase" class="title-icon"></i> Internships & Experiences</h3>
+                        
+                        <div class="experience-list">
+                            <!-- Rooman Technologies (Current) -->
+                            <div class="experience-card glass-card active-card">
+                                <div class="experience-badge">Current</div>
+                                <div class="exp-header">
+                                    <h4>Full Stack Java Intern (Offline)</h4>
+                                    <span class="exp-duration">22 June 2026 – Present</span>
+                                </div>
+                                <p class="exp-company"><i data-lucide="building"></i> Rooman Technologies</p>
+                                <ul class="exp-responsibilities">
+                                    <li>Learning frontend development concepts to build modular user interfaces.</li>
+                                    <li>Exploring full-stack development fundamentals integrating frontend with Java microservices.</li>
+                                    <li>Working on practical implementations and real-world system patterns.</li>
+                                    <li>Improving problem-solving and full-stack development skills under mentorship.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Codec Technologies -->
+                            <div class="experience-card glass-card">
+                                <div class="exp-header">
+                                    <h4>Web Developer Intern</h4>
+                                    <span class="exp-duration">May 2026 – June 2026</span>
+                                </div>
+                                <p class="exp-company"><i data-lucide="building"></i> Codec Technologies India</p>
+                                <ul class="exp-responsibilities">
+                                    <li>Learned web development fundamentals and modern CSS frameworks.</li>
+                                    <li>Worked on practical implementation concepts for responsive designs.</li>
+                                    <li>Developed responsive web projects using AI-assisted programming tools.</li>
+                                    <li>Strengthened development workflow and algorithmic problem-solving skills.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Tata Cybersecurity -->
+                            <div class="experience-card glass-card">
+                                <div class="exp-header">
+                                    <h4>Cybersecurity Job Simulation</h4>
+                                    <span class="exp-duration">2026</span>
+                                </div>
+                                <p class="exp-company"><i data-lucide="shield"></i> Tata (Forage)</p>
+                                <ul class="exp-responsibilities">
+                                    <li>Identity and Access Management (IAM)</li>
+                                    <li>Log Analysis</li>
+                                    <li>Threat Detection</li>
+                                    <li>RBAC implementation</li>
+                                    <li>MFA security solutions</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Journey Timeline -->
+                    <div class="timeline-col">
+                        <h3 class="sub-section-title"><i data-lucide="milestone" class="title-icon"></i> Milestones</h3>
+                        <div class="timeline-track">
+                            <!-- Milestone 1 -->
+                            <div class="timeline-node">
+                                <div class="node-indicator"></div>
+                                <div class="node-content glass-card">
+                                    <span class="node-year">2024</span>
+                                    <h4>Started BCA Degree</h4>
+                                    <p>Enrolled in Computer Applications at University College for Women, Malleshwaram.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Milestone 2 -->
+                            <div class="timeline-node">
+                                <div class="node-indicator"></div>
+                                <div class="node-content glass-card">
+                                    <span class="node-year">2024</span>
+                                    <h4>Web Development Journey</h4>
+                                    <p>Began learning core web programming: HTML5, CSS3, and JavaScript basics.</p>
+                                </div>
+                            </div>
+
+                            <!-- Milestone 3 -->
+                            <div class="timeline-node">
+                                <div class="node-indicator"></div>
+                                <div class="node-content glass-card">
+                                    <span class="node-year">2025</span>
+                                    <h4>First Practical Web Projects</h4>
+                                    <p>Engineered responsive client layouts, basic interactive widgets, and logic games.</p>
+                                </div>
+                            </div>
+
+                            <!-- Milestone 4 -->
+                            <div class="timeline-node">
+                                <div class="node-indicator"></div>
+                                <div class="node-content glass-card">
+                                    <span class="node-year">2026</span>
+                                    <h4>Internships & Simulations</h4>
+                                    <p>Completed Web Developer internship at Codec Technologies and Tata Cyber simulation.</p>
+                                </div>
+                            </div>
+
+                            <!-- Milestone 5 -->
+                            <div class="timeline-node">
+                                <div class="node-indicator"></div>
+                                <div class="node-content glass-card">
+                                    <span class="node-year">2026</span>
+                                    <h4>Full Stack Java Internship</h4>
+                                    <p>Started intensive offline engineering internship at Rooman Technologies.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding section-bg">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">My Creative Work</p>
+                    <h2 class="section-title">Projects Showcase</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Featured Projects Grid -->
+                <h3 class="project-grid-title"><i data-lucide="star" class="title-icon text-yellow"></i> Featured Projects</h3>
+                <div class="projects-grid">
+                    <!-- Project 1: Amazon Web Clone -->
+                    <div class="project-card glass-card">
+                        <div class="project-image-box">
+                            <i data-lucide="shopping-bag" class="proj-placeholder-icon"></i>
+                            <div class="project-overlay">
+                                <a href="https://chandanachandanan34-ui.github.io/amazon_web-clone/" target="_blank" rel="noopener" class="proj-overlay-btn"><i data-lucide="external-link"></i> Live Demo</a>
+                                <a href="https://github.com/chandanachandanan34-ui/amazon_web-clone" target="_blank" rel="noopener" class="proj-overlay-btn"><i data-lucide="github"></i> Code</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h4>Amazon Web Clone</h4>
+                            <p>Responsive Amazon-inspired e-commerce storefront with custom search styling, modern product cards layout, and dynamic responsive drawer menu.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://chandanachandanan34-ui.github.io/amazon_web-clone/" target="_blank" rel="noopener" class="proj-btn"><i data-lucide="globe"></i> Demo</a>
+                                <a href="https://github.com/chandanachandanan34-ui/amazon_web-clone" target="_blank" rel="noopener" class="proj-btn outline"><i data-lucide="github"></i> Repository</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Flag Quiz Game -->
+                    <div class="project-card glass-card">
+                        <div class="project-image-box">
+                            <i data-lucide="trophy" class="proj-placeholder-icon"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/chandanachandanan34-ui/flag-quiz-game" target="_blank" rel="noopener" class="proj-overlay-btn"><i data-lucide="github"></i> Code</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h4>Flag Quiz Game</h4>
+                            <p>Interactive quiz application for identifying country flags.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/chandanachandanan34-ui/flag-quiz-game" target="_blank" rel="noopener" class="proj-btn"><i data-lucide="github"></i> Repository</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Blog Using HTTP -->
+                    <div class="project-card glass-card">
+                        <div class="project-image-box">
+                            <i data-lucide="text-quote" class="proj-placeholder-icon"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/chandanachandanan34-ui/blog_using_http" target="_blank" rel="noopener" class="proj-overlay-btn"><i data-lucide="github"></i> Code</a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h4>Blog Using HTTP</h4>
+                            <p>Blog application implementing backend concepts and HTTP functionality.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/chandanachandanan34-ui/blog_using_http" target="_blank" rel="noopener" class="proj-btn"><i data-lucide="github"></i> Repository</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Projects Section -->
+                <h3 class="project-grid-title mt-5"><i data-lucide="folder" class="title-icon"></i> Additional Projects</h3>
+                <div class="secondary-projects-grid">
+                    <!-- Secondary 1 -->
+                    <div class="secondary-project-card glass-card">
+                        <div class="sec-proj-header">
+                            <i data-lucide="music" class="sec-proj-icon"></i>
+                            <a href="https://github.com/chandanachandanan34-ui" target="_blank" rel="noopener" class="sec-proj-link"><i data-lucide="github"></i></a>
+                        </div>
+                        <h4>Drum Keyboard Animation</h4>
+                        <p>Interactive keyboard layout matching drum pad notes with CSS sound-trigger animations.</p>
+                        <div class="sec-proj-tech">
+                            <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- Secondary 2 -->
+                    <div class="secondary-project-card glass-card">
+                        <div class="sec-proj-header">
+                            <i data-lucide="globe-2" class="sec-proj-icon"></i>
+                            <a href="https://github.com/chandanachandanan34-ui" target="_blank" rel="noopener" class="sec-proj-link"><i data-lucide="github"></i></a>
+                        </div>
+                        <h4>My First Web</h4>
+                        <p>Initial web layout containing basic elements, CSS styling experiments, and structural layout.</p>
+                        <div class="sec-proj-tech">
+                            <span>HTML</span> <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Verified Achievements</p>
+                    <h2 class="section-title">Certificates</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Upload Instructions Tip -->
+                <div class="certificates-instruction glass-card">
+                    <i data-lucide="info" class="text-purple"></i>
+                    <p>Recruiters: Click on any certificate card to view details or upload verification copy.</p>
+                </div>
+
+                <!-- Certificates Grid -->
+                <div class="certificates-grid" id="certificatesGrid">
+                    <!-- Certificate 1 -->
+                    <div class="cert-card glass-card" data-cert-id="oops-java">
+                        <div class="cert-preview-box">
+                            <i data-lucide="file-badge-2" class="cert-icon"></i>
+                            <span class="cert-upload-status">No Certificate Uploaded</span>
+                        </div>
+                        <div class="cert-body">
+                            <h4>OOPS in Java</h4>
+                            <p class="cert-issuer">Simplilearn</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="cert-card glass-card" data-cert-id="dsa-simplilearn">
+                        <div class="cert-preview-box">
+                            <i data-lucide="file-badge-2" class="cert-icon"></i>
+                            <span class="cert-upload-status">No Certificate Uploaded</span>
+                        </div>
+                        <div class="cert-body">
+                            <h4>Basics of Data Structures & Algorithms</h4>
+                            <p class="cert-issuer">Simplilearn</p>
+
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="cert-card glass-card" data-cert-id="mongodb-overview">
+                        <div class="cert-preview-box">
+                            <i data-lucide="file-badge-2" class="cert-icon"></i>
+                            <span class="cert-upload-status">No Certificate Uploaded</span>
+                        </div>
+                        <div class="cert-body">
+                            <h4>MongoDB Overview: Core Concepts and Architecture</h4>
+                            <p class="cert-issuer">MongoDB University</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4 -->
+                    <div class="cert-card glass-card" data-cert-id="tata-cyber">
+                        <div class="cert-preview-box">
+                            <i data-lucide="file-badge-2" class="cert-icon"></i>
+                            <span class="cert-upload-status">No Certificate Uploaded</span>
+                        </div>
+                        <div class="cert-body">
+                            <h4>Tata Cybersecurity Virtual Experience Certificate</h4>
+                            <p class="cert-issuer">Forage</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 5 -->
+                    <div class="cert-card glass-card" data-cert-id="deloitte-cyber">
+                        <div class="cert-preview-box">
+                            <i data-lucide="file-badge-2" class="cert-icon"></i>
+                            <span class="cert-upload-status">No Certificate Uploaded</span>
+                        </div>
+                        <div class="cert-body">
+                            <h4>Deloitte Cyber Job Simulation Certificate</h4>
+                            <p class="cert-issuer">Forage</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 6 -->
+                    <div class="cert-card glass-card" data-cert-id="academic-excellence">
+                        <div class="cert-preview-box">
+                            <i data-lucide="file-badge-2" class="cert-icon"></i>
+                            <span class="cert-upload-status">No Certificate Uploaded</span>
+                        </div>
+                        <div class="cert-body">
+                            <h4>Academic Excellence Award Certificate</h4>
+                            <p class="cert-issuer">College Recognition</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GitHub Activity Section -->
+        <section id="github" class="section-padding section-bg">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Open Source Metrics</p>
+                    <h2 class="section-title">GitHub Activity</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <!-- Profile Stats Summary Card -->
+                <div class="github-profile-summary glass-card">
+                    <div class="gh-summary-left">
+                        <i data-lucide="github" class="gh-logo-lg"></i>
+                        <div>
+                            <h3>chandanachandanan34-ui</h3>
+                            <p class="gh-bio">BCA Student | Full Stack Java Developer | Frontend Developer</p>
+                            <a href="https://github.com/chandanachandanan34-ui" target="_blank" rel="noopener" class="gh-profile-btn"><i data-lucide="external-link"></i> View Profile</a>
+                        </div>
+                    </div>
+                    <div class="gh-summary-right">
+                        <div class="stat-badge">
+                            <span class="stat-num" id="ghRepoCount">5</span>
+                            <span class="stat-lbl">Repositories</span>
+                        </div>
+                        <div class="stat-badge">
+                            <span class="stat-num" id="ghGistsCount">0</span>
+                            <span class="stat-lbl">Gists</span>
+                        </div>
+                        <div class="stat-badge">
+                            <span class="stat-num" id="ghFollowers">--</span>
+                            <span class="stat-lbl">Followers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GitHub Visual Grid -->
+                <div class="github-stats-grid">
+                    <!-- Top Languages -->
+                    <div class="github-stats-card glass-card">
+                        <h3><i data-lucide="pie-chart" class="text-purple"></i> Top Languages</h3>
+                        <div class="lang-distribution">
+                            <div class="lang-progress-bar">
+                                <div class="lang-progress html-progress" style="width: 45%;"></div>
+                                <div class="lang-progress css-progress" style="width: 35%;"></div>
+                                <div class="lang-progress js-progress" style="width: 15%;"></div>
+                                <div class="lang-progress other-progress" style="width: 5%;"></div>
+                            </div>
+                            <ul class="lang-list">
+                                <li><span class="lang-indicator html-bg"></span> HTML (45%)</li>
+                                <li><span class="lang-indicator css-bg"></span> CSS (35%)</li>
+                                <li><span class="lang-indicator js-bg"></span> JavaScript (15%)</li>
+                                <li><span class="lang-indicator other-bg"></span> Others (5%)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Git Stats Cards -->
+                    <div class="github-stats-card glass-card">
+                        <h3><i data-lucide="bar-chart-2" class="text-indigo"></i> Coding Statistics</h3>
+                        <div class="stats-counter-list">
+                            <div class="stat-counter-item">
+                                <span>Total Commits (2026)</span>
+                                <strong class="text-white" id="ghTotalCommits">184</strong>
+                            </div>
+                            <div class="stat-counter-item">
+                                <span>PR Contributions</span>
+                                <strong class="text-white" id="ghPRs">12</strong>
+                            </div>
+                            <div class="stat-counter-item">
+                                <span>Longest Streak</span>
+                                <strong class="text-purple">14 days</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GitHub Contribution Heatmap Card -->
+                <div class="github-heatmap-card glass-card">
+                    <h3><i data-lucide="calendar" class="text-purple"></i> Contribution Heatmap</h3>
+                    <div class="heatmap-container">
+                        <!-- Fetch purple themed ghchart -->
+                        <img src="https://ghchart.rshah.org/a855f7/chandanachandanan34-ui" 
+                             alt="chandanachandanan34-ui GitHub Contribution Chart"
+                             class="heatmap-image"
+                             id="ghHeatmapImage"
+                             onerror="this.style.display='none'; document.getElementById('heatmapFallback').style.display='flex';">
+                        <!-- Premium SVG fallback if URL fails -->
+                        <div id="heatmapFallback" class="heatmap-fallback" style="display: none;">
+                            <div class="fallback-cells-grid"></div>
+                            <span class="fallback-text">Failed to fetch live contribution chart. Showing cached dashboard view.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Repositories Grid -->
+                <h3 class="project-grid-title mt-4"><i data-lucide="git-branch" class="title-icon"></i> Live Repository Cards</h3>
+                <div class="repos-grid" id="githubReposGrid">
+                    <!-- Placeholder Loading Cards -->
+                    <div class="repo-loading-card glass-card">
+                        <div class="shimmer header-shimmer"></div>
+                        <div class="shimmer desc-shimmer"></div>
+                        <div class="shimmer footer-shimmer"></div>
+                    </div>
+                    <div class="repo-loading-card glass-card">
+                        <div class="shimmer header-shimmer"></div>
+                        <div class="shimmer desc-shimmer"></div>
+                        <div class="shimmer footer-shimmer"></div>
+                    </div>
+                    <div class="repo-loading-card glass-card">
+                        <div class="shimmer header-shimmer"></div>
+                        <div class="shimmer desc-shimmer"></div>
+                        <div class="shimmer footer-shimmer"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights & Recognition Section -->
+        <section id="highlights" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Accolades & Leadership</p>
+                    <h2 class="section-title">Highlights</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="highlights-grid">
+                    <!-- Highlight 1 -->
+                    <div class="highlight-item-card glass-card">
+                        <div class="highlight-icon-outer gold">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="highlight-body">
+                            <h4>🏆 Academic Excellence Award</h4>
+                            <p class="highlight-source">Official College Recognition</p>
+                            <p>Acknowledged for outstanding academic performance, leadership skills, and active participation in university computer science programs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight 2 -->
+                    <div class="highlight-item-card glass-card">
+                        <div class="highlight-icon-outer silver">
+                            <i data-lucide="trophy"></i>
+                        </div>
+                        <div class="highlight-body">
+                            <h4>🏅 Karnataka State Level Essay Competition</h4>
+                            <p class="highlight-source">State Level Event</p>
+                            <p>Awarded recognition in a state-level literature and critical analysis event representing the college.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight 3 -->
+                    <div class="highlight-item-card glass-card">
+                        <div class="highlight-icon-outer purple">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <div class="highlight-body">
+                            <h4>🎯 Sports Secretary</h4>
+                            <p class="highlight-source">College Student Council</p>
+                            <p>Led student sports activities, organized inter-collegiate athletic fixtures, and managed college sports teams.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight 4 -->
+                    <div class="highlight-item-card glass-card">
+                        <div class="highlight-icon-outer blue">
+                            <i data-lucide="users"></i>
+                        </div>
+                        <div class="highlight-body">
+                            <h4>🎉 Event Coordinator</h4>
+                            <p class="highlight-source">Technical & Cultural Festivals</p>
+                            <p>Organized and managed college events, directing multiple committees and managing budget tracks.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight 5 -->
+                    <div class="highlight-item-card glass-card">
+                        <div class="highlight-icon-outer bronze">
+                            <i data-lucide="flame"></i>
+                        </div>
+                        <div class="highlight-body">
+                            <h4>🚀 Never Stop Learning Mindset</h4>
+                            <p class="highlight-source">Personal Philosophy</p>
+                            <p>Constantly exploring online simulators, developing experimental projects, and earning industry-aligned credentials.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding section-bg">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Get In Touch</p>
+                    <h2 class="section-title">Contact</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left Card: Let's Connect -->
+                    <div class="glass-card contact-card let-connect-card">
+                        <h3>Let's Connect</h3>
+                        <p class="contact-subtitle">I'm always open to discussing projects, creative ideas, opportunities, and collaborations.</p>
+                        
+                        <div class="contact-rows-list">
+                            <!-- Email Row -->
+                            <a href="mailto:chandanachandanan34@gmail.com" class="contact-row glass-card">
+                                <div class="contact-row-icon-box email-glow">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-row-content">
+                                    <span class="contact-row-lbl">Email</span>
+                                    <span class="contact-row-val">chandanachandanan34@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <!-- LinkedIn Row -->
+                            <a href="https://www.linkedin.com/in/chandana-080216-n/" target="_blank" rel="noopener" class="contact-row glass-card">
+                                <div class="contact-row-icon-box linkedin-glow">
+                                    <i data-lucide="linkedin"></i>
+                                </div>
+                                <div class="contact-row-content">
+                                    <span class="contact-row-lbl">LinkedIn</span>
+                                    <span class="contact-row-val">linkedin.com/in/chandana-080216-n/</span>
+                                </div>
+                            </a>
+
+                            <!-- GitHub Row -->
+                            <a href="https://github.com/chandanachandanan34-ui" target="_blank" rel="noopener" class="contact-row glass-card">
+                                <div class="contact-row-icon-box github-glow">
+                                    <i data-lucide="github"></i>
+                                </div>
+                                <div class="contact-row-content">
+                                    <span class="contact-row-lbl">GitHub</span>
+                                    <span class="contact-row-val">github.com/chandanachandanan34-ui</span>
+                                </div>
+                            </a>
+
+                            <!-- Location Row -->
+                            <div class="contact-row glass-card">
+                                <div class="contact-row-icon-box location-glow">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-row-content">
+                                    <span class="contact-row-lbl">Location</span>
+                                    <span class="contact-row-val">Bengaluru, Karnataka, India</span>
+                                </div>
+                            </div>
+
+                            <!-- Current Status Row -->
+                            <div class="contact-row glass-card">
+                                <div class="contact-row-icon-box status-glow">
+                                    <i data-lucide="briefcase"></i>
+                                </div>
+                                <div class="contact-row-content">
+                                    <span class="contact-row-lbl">Current Status</span>
+                                    <span class="contact-row-val">Currently working as Full Stack Java Intern at Rooman Technologies</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Icon Links -->
+                        <div class="socials-footer-block">
+                            <h4>Let's Connect On</h4>
+                            <div class="social-circle-buttons">
+                                <a href="https://www.linkedin.com/in/chandana-080216-n/" target="_blank" rel="noopener" class="social-circle-btn" aria-label="LinkedIn">
+                                    <i data-lucide="linkedin"></i>
+                                </a>
+                                <a href="https://github.com/chandanachandanan34-ui" target="_blank" rel="noopener" class="social-circle-btn" aria-label="GitHub">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="mailto:chandanachandanan34@gmail.com" class="social-circle-btn" aria-label="Email">
+                                    <i data-lucide="mail"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Card: Send Me a Message -->
+                    <div class="glass-card contact-card send-message-card">
+                        <h3>Send Me a Message</h3>
+                        
+                        <form id="contactForm">
+                            <!-- Name Input -->
+                            <div class="form-input-wrapper">
+                                <label for="formName">Name</label>
+                                <div class="input-icon-box">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="formName" name="name" placeholder="Your Name" required>
+                                </div>
+                            </div>
+
+                            <!-- Email Input -->
+                            <div class="form-input-wrapper">
+                                <label for="formEmail">Email</label>
+                                <div class="input-icon-box">
+                                    <i data-lucide="mail" class="input-icon"></i>
+                                    <input type="email" id="formEmail" name="email" placeholder="Your Email" required>
+                                </div>
+                            </div>
+
+                            <!-- Subject Input -->
+                            <div class="form-input-wrapper">
+                                <label for="formSubject">Subject</label>
+                                <div class="input-icon-box">
+                                    <i data-lucide="file-text" class="input-icon"></i>
+                                    <input type="text" id="formSubject" name="subject" placeholder="Subject" required>
+                                </div>
+                            </div>
+
+                            <!-- Message Textarea -->
+                            <div class="form-input-wrapper">
+                                <label for="formMessage">Message</label>
+                                <div class="input-icon-box align-top">
+                                    <i data-lucide="message-square" class="input-icon"></i>
+                                    <textarea id="formMessage" name="message" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-primary btn-block btn-submit" id="formSubmitBtn">
+                                <i data-lucide="send"></i> Send Message
+                            </button>
+                        </form>
+
+                        <p class="form-security-note">Your message is safe with me. I'll get back to you soon.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: Profile Area -->
+                <div class="footer-col footer-profile-col">
+                    <div class="footer-logo-box">
+                        <div class="footer-logo-avatar">CN</div>
+                        <span class="footer-name">Chandana N</span>
+                    </div>
+                    <p class="footer-title">BCA Student | Full Stack Java Developer | Frontend Developer</p>
+                    <p class="footer-quote">"Code. Learn. Build. Repeat."</p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col footer-links-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home"><i data-lucide="chevron-right"></i> Home</a></li>
+                        <li><a href="#about"><i data-lucide="chevron-right"></i> About</a></li>
+                        <li><a href="#projects"><i data-lucide="chevron-right"></i> Projects</a></li>
+                        <li><a href="#contact"><i data-lucide="chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Let's Connect -->
+                <div class="footer-col footer-socials-col">
+                    <h3>Let's Connect</h3>
+                    <div class="footer-social-links">
+                        <a href="https://www.linkedin.com/in/chandana-080216-n/" target="_blank" rel="noopener" class="footer-social-row">
+                            <i data-lucide="linkedin" class="social-icon"></i>
+                            <span class="social-label">LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/chandanachandanan34-ui" target="_blank" rel="noopener" class="footer-social-row">
+                            <i data-lucide="github" class="social-icon"></i>
+                            <span class="social-label">GitHub</span>
+                        </a>
+                        <a href="mailto:chandanachandanan34@gmail.com" class="footer-social-row">
+                            <i data-lucide="mail" class="social-icon"></i>
+                            <span class="social-label">Email</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 4: Current Status -->
+                <div class="footer-col footer-status-col">
+                    <h3>Current Status</h3>
+                    <div class="status-block">
+                        <span class="status-label">Currently:</span>
+                        <p class="status-value">Full Stack Java Intern</p>
+                        <p class="status-subvalue">Rooman Technologies</p>
+                    </div>
+                    <div class="learning-block">
+                        <span class="status-label">Learning:</span>
+                        <ul>
+                            <li>Full Stack Java</li>
+                            <li>Cybersecurity</li>
+                            <li>Modern Web Technologies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer Bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Chandana N. All Rights Reserved.</p>
+                <p>Designed & Developed with ❤️ by Chandana N</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Certificate Upload Modal -->
+    <div class="modal-overlay" id="certModal">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modalClose" aria-label="Close modal"><i data-lucide="x"></i></button>
+            <h3 id="modalCertTitle">Certificate View</h3>
+            <p id="modalCertIssuer" class="text-purple">Udemy Certificate</p>
+            
+            <div class="modal-image-display" id="modalImageDisplay">
+                <div class="no-cert-loaded">
+                    <i data-lucide="image-off" class="no-img-icon"></i>
+                    <p>No credential image uploaded yet</p>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <div class="upload-btn-wrapper">
+                    <button class="btn btn-secondary"><i data-lucide="upload"></i> Select Image File</button>
+                    <input type="file" id="certFileInput" accept="image/*">
+                </div>
+                <button class="btn btn-outline" id="clearCertBtn" style="display: none;"><i data-lucide="trash-2"></i> Remove</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast Notification -->
+    <div class="toast" id="successToast">
+        <i data-lucide="check-circle" class="toast-icon"></i>
+        <div class="toast-body">
+            <h4 id="toastTitle">Success</h4>
+            <p id="toastMessage">Your action completed successfully.</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
